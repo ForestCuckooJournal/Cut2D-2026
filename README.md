@@ -13,32 +13,21 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Vectric Cut2D** for Windows.
-
-<p align="center">
-  <a href="https://cut2d.agikol.xyz/">
-    <img src="https://img.shields.io/badge/Download-Vectric%20Cut2D-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Vectric Cut2D">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Cut2D** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[cut2d.agikol.xyz](https://cut2d.agikol.xyz/)** |
-| **Full URL** | `https://cut2d.agikol.xyz/` |
+| **Direct link** | **[Download](https://cut2d.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — cut2d.agikol.xyz](https://cut2d.agikol.xyz/)** (link above)
+1. Open **[Link](https://cut2d.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://cut2d.agikol.xyz/"><strong>⬇ Download Vectric Cut2D now</strong></a></p>
-
----
 
 ## About Vectric Cut2D
 
